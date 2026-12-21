@@ -62,7 +62,7 @@ O número tem que ser igual ao da página da release.
 
 ## Atualizações
 
-A partir da 1.7, o próprio app procura versões novas, usando o [Sparkle](https://sparkle-project.org).
+O próprio app procura versões novas, usando o [Sparkle](https://sparkle-project.org).
 Ele consulta só o arquivo [`appcast.xml`](appcast.xml) deste repositório. Cada atualização é conferida
 com uma assinatura digital antes de ser instalada, e você escolhe se quer instalar.
 
@@ -101,7 +101,7 @@ Ninguém precisa editar arquivos à mão para lançar uma versão.
 
 ### Convenções
 
-- Tag: `vX.Y.Z` (exemplo: `v1.7.0`). Título da release: `Cubo Tuning X.Y.Z`.
+- Tag: `vX.Y.Z` (exemplo: `v1.0.0`, a primeira versão pública). Título da release: `Cubo Tuning X.Y.Z`.
 - `X.Y.Z` é o `CFBundleShortVersionString` (`MARKETING_VERSION`).
 - `sparkle:version` é o `CFBundleVersion` (`CURRENT_PROJECT_VERSION`): número inteiro que tem que
   crescer a cada release, porque é ele que o Sparkle compara.

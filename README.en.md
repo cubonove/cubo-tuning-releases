@@ -61,7 +61,7 @@ The result must match the one on the release page.
 
 ## Updates
 
-Starting with 1.7, the app checks for new versions itself, using [Sparkle](https://sparkle-project.org).
+The app checks for new versions itself, using [Sparkle](https://sparkle-project.org).
 It only reads this repository's [`appcast.xml`](appcast.xml). Every update is checked against a digital
 signature before it is installed, and you decide whether to install it.
 
