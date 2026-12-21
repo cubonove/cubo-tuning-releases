@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Feed do Sparkle do Cubo Tuning.
+  Servido pelo GitHub Pages em:
+    https://cubonove.github.io/cubo-tuning-releases/appcast.xml
+
+  Não edite à mão na hora de publicar: o script de publicação do repositório do app
+  acrescenta um <item> por versão, sempre no topo do <channel> (mais nova primeiro).
+  Enquanto não houver nenhum <item>, o app responde "Você já está na versão mais recente".
+
+  Modelo de <item> (copiar sem os comentários; trocar X.Y.Z, N, datas e assinatura):
+
+  <item>
+    <title>Cubo Tuning X.Y.Z</title>
+    <pubDate>Mon, 21 Dec 2026 12:00:00 -0300</pubDate>
+    <sparkle:version>N</sparkle:version>
+    <sparkle:shortVersionString>X.Y.Z</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+    <sparkle:releaseNotesLink>https://cubonove.github.io/cubo-tuning-releases/notas/X.Y.Z/en.html</sparkle:releaseNotesLink>
+    <sparkle:releaseNotesLink xml:lang="pt-BR">https://cubonove.github.io/cubo-tuning-releases/notas/X.Y.Z/pt-BR.html</sparkle:releaseNotesLink>
+    <sparkle:releaseNotesLink xml:lang="pt-PT">https://cubonove.github.io/cubo-tuning-releases/notas/X.Y.Z/pt-PT.html</sparkle:releaseNotesLink>
+    <sparkle:releaseNotesLink xml:lang="es">https://cubonove.github.io/cubo-tuning-releases/notas/X.Y.Z/es.html</sparkle:releaseNotesLink>
+    <enclosure
+      url="https://github.com/cubonove/cubo-tuning-releases/releases/download/vX.Y.Z/CuboTuning.dmg"
+      length="TAMANHO_EM_BYTES"
+      type="application/octet-stream"
+      sparkle:edSignature="ASSINATURA_EDDSA_BASE64" />
+  </item>
+
+  Regras:
+  - sparkle:version é o CFBundleVersion (número inteiro que só cresce). É ele que o Sparkle compara.
+  - sparkle:shortVersionString é o CFBundleShortVersionString (X.Y.Z), o que a pessoa vê.
+  - A url do enclosure aponta para a tag (vX.Y.Z), nunca para "latest": a assinatura vale só para aquele arquivo.
+  - length e sparkle:edSignature saem do sign_update do Sparkle, rodado no Mac de quem publica.
+-->
+<rss version="2.0"
+     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Cubo Tuning</title>
+    <link>https://cubonove.github.io/cubo-tuning-releases/appcast.xml</link>
+    <description>Atualizações do Cubo Tuning</description>
+    <language>pt-BR</language>
+  </channel>
+</rss>

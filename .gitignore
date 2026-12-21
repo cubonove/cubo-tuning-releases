@@ -1,0 +1,43 @@
+# Este repositório guarda só textos: README, appcast e notas de versão.
+# Os instaladores vão como anexos das releases do GitHub, nunca no git.
+
+# Binários e pacotes
+*.dmg
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.pkg
+*.app/
+*.xcarchive/
+*.delta
+*.dSYM/
+*.ipa
+build/
+dist/
+out/
+
+# Chaves e segredos (a chave EdDSA do Sparkle fica só no Keychain do Mac de quem publica)
+*.pem
+*.key
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*private*key*
+*eddsa*
+*ed25519*
+sparkle_private*
+.env
+.env.*
+*.secret
+secrets/
+
+# Sistema e editores
+.DS_Store
+.AppleDouble
+Icon?
+._*
+*.swp
+.vscode/
+.idea/
