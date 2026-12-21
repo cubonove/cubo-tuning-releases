@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Site do Cubo Tuning · Cubo Tuning website
+    url: https://cubotuning.com.br
+    about: Download, dicas e perguntas frequentes. · Download, tips and FAQ.
+  - name: Como abrir na primeira vez · First launch help
+    url: https://github.com/cubonove/cubo-tuning-releases#primeira-abertura-abrir-mesmo-assim
+    about: Se o macOS não deixar abrir o app, veja aqui antes de relatar. · If macOS won't open the app, check this first.

@@ -1,0 +1,43 @@
+name: Sugerir melhoria · Suggest an improvement
+description: Uma ideia para o Cubo Tuning ficar melhor. · An idea to make Cubo Tuning better.
+title: "[Ideia] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado pela ideia. Escreva em português, inglês ou espanhol, como preferir.
+
+        Thanks for the idea. Write in Portuguese, English or Spanish, whichever you prefer.
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Sua ideia · Your idea
+      description: O que o Cubo Tuning poderia fazer? · What could Cubo Tuning do?
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Para que serve · Why it helps
+      description: Em que situação isso ajudaria você? · When would this help you?
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: Versão do Cubo Tuning · Cubo Tuning version
+      description: Opcional. · Optional.
+      placeholder: "1.0.0 (2)"
+  - type: input
+    id: macos
+    attributes:
+      label: Versão do macOS · macOS version
+      description: Opcional. · Optional.
+      placeholder: "macOS 15.2"
+  - type: input
+    id: arch
+    attributes:
+      label: Processador do Mac · Mac processor
+      description: Opcional. · Optional.
+      placeholder: "Apple Silicon"

@@ -66,6 +66,14 @@ O próprio app procura versões novas, usando o [Sparkle](https://sparkle-projec
 Ele consulta só o arquivo [`appcast.xml`](appcast.xml) deste repositório. Cada atualização é conferida
 com uma assinatura digital antes de ser instalada, e você escolhe se quer instalar.
 
+## Relatar um problema ou sugerir melhoria
+
+- [Relatar um problema](https://github.com/cubonove/cubo-tuning-releases/issues/new?template=bug.yml)
+- [Sugerir uma melhoria](https://github.com/cubonove/cubo-tuning-releases/issues/new?template=melhoria.yml)
+
+Precisa de uma conta gratuita no GitHub. Pode escrever em português, inglês ou espanhol. O app também tem
+o atalho "Relatar um problema" no Sobre, que já preenche a versão do app e do macOS.
+
 ## Termos
 
 O Cubo Tuning é gratuito e fornecido como está, sem garantia. Leia os [termos de uso](TERMOS.md).
@@ -123,6 +131,14 @@ Ninguém precisa editar arquivos à mão para lançar uma versão.
 
 A ordem importa: a release com o `.dmg` tem que existir antes do push do `appcast.xml`, senão o app
 encontra uma versão cujo download ainda não existe.
+
+### Issues (formulários)
+
+- Formulários em `.github/ISSUE_TEMPLATE/`: `bug.yml` (Relatar problema) e `melhoria.yml` (Sugerir melhoria).
+  Issue em branco está desligada (`config.yml`).
+- O app abre o formulário já preenchido pela URL, com os ids dos campos:
+  `https://github.com/cubonove/cubo-tuning-releases/issues/new?template=bug.yml&app_version=1.0.0%20(2)&macos=15.2&arch=Apple%20Silicon`
+  (`arch` é `Apple Silicon` ou `Intel`; valores codificados para URL). Só esses três campos, nada da pessoa.
 
 ### GitHub Pages
 

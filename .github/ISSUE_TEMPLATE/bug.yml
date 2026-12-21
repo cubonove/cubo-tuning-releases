@@ -1,0 +1,65 @@
+name: Relatar problema · Report a problem
+description: Algo não funciona como deveria no Cubo Tuning. · Something in Cubo Tuning doesn't work as it should.
+title: "[Problema] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar. Escreva em português, inglês ou espanhol, como preferir.
+        Não cole senhas, nomes de clientes nem outros dados pessoais: este repositório é público.
+
+        Thanks for letting us know. Write in Portuguese, English or Spanish, whichever you prefer.
+        Don't paste passwords or other personal data: this repository is public.
+  - type: input
+    id: app_version
+    attributes:
+      label: Versão do Cubo Tuning · Cubo Tuning version
+      description: Menu do Cubo Tuning › Sobre. · Cubo Tuning menu › About.
+      placeholder: "1.0.0 (2)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: Versão do macOS · macOS version
+      description: Menu Apple › Sobre este Mac. · Apple menu › About This Mac.
+      placeholder: "macOS 15.2"
+    validations:
+      required: true
+  - type: input
+    id: arch
+    attributes:
+      label: Processador do Mac · Mac processor
+      description: Apple Silicon (M1, M2, M3…) ou Intel. · Apple Silicon (M1, M2, M3…) or Intel.
+      placeholder: "Apple Silicon"
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: O que você fez · Steps to reproduce
+      description: Passo a passo até o problema. · Step by step until the problem.
+      placeholder: |
+        1. Abri a aba Limpeza · Opened the Cleanup tab
+        2. Cliquei em… · Clicked…
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava · What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: ocorrido
+    attributes:
+      label: O que aconteceu · What happened
+      description: Se puder, anexe uma captura de tela arrastando a imagem para cá. · If you can, drag a screenshot here.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Mais alguma coisa? · Anything else?
+      description: Opcional. · Optional.

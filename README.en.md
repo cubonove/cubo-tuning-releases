@@ -65,6 +65,14 @@ The app checks for new versions itself, using [Sparkle](https://sparkle-project.
 It only reads this repository's [`appcast.xml`](appcast.xml). Every update is checked against a digital
 signature before it is installed, and you decide whether to install it.
 
+## Report a problem or suggest an improvement
+
+- [Report a problem](https://github.com/cubonove/cubo-tuning-releases/issues/new?template=bug.yml)
+- [Suggest an improvement](https://github.com/cubonove/cubo-tuning-releases/issues/new?template=melhoria.yml)
+
+You need a free GitHub account. Write in English, Portuguese or Spanish. The app's About window also has
+a "Report a problem" shortcut that fills in the app and macOS versions for you.
+
 ## Terms
 
 Cubo Tuning is free and provided as is, without warranty. Read the [terms of use](TERMOS.md#english).
