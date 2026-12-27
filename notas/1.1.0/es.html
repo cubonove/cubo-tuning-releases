@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cubo Tuning 1.1.0</title>
+<style>
+:root{color-scheme:light dark}
+body{font:13px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;margin:16px 20px;color:#1d1d1f;background:transparent}
+h1{font-size:17px;margin:0 0 2px}
+.data{color:#6e6e73;margin:0 0 14px}
+h2{font-size:13px;margin:14px 0 4px}
+ul{margin:0;padding-left:20px}
+li{margin:2px 0}
+.req{color:#6e6e73;font-size:12px;margin-top:18px;border-top:1px solid #d2d2d7;padding-top:8px}
+@media (prefers-color-scheme:dark){body{color:#f5f5f7}.data,.req{color:#a1a1a6}.req{border-color:#424245}}
+</style>
+</head>
+<body>
+  <h1>Cubo Tuning 1.1.0</h1>
+  <p class="data">Publicada el 27/12/2026</p>
+  <h2>Novedades</h2>
+  <ul>
+    <li>Liberar cachés con un clic, en la pestaña Limpieza: navegadores, agentes de IA, herramientas de desarrollo y otras apps. Las cookies, el historial, las contraseñas y las conversaciones se conservan. Las apps abiertas quedan fuera, y puedes cerrarlas y liberar todo de una vez. Las cachés se borran definitivamente y las apps las recrean; los registros antiguos van a la Papelera.</li>
+    <li>Liberar cachés también quita versiones antiguas de Claude Code, de Cursor Agent y de las extensiones de Cursor y Antigravity. La actual y las que están en uso se quedan. En la limpieza automática van a la Papelera.</li>
+    <li>Liberar memoria, en la pestaña Memoria y en la barra de menús: las apps pesadas que están inactivas ya vienen marcadas y un clic las cierra todas. Cada una se cierra de forma normal y puede pedirte que guardes. Al final ves cuánto liberaste, medido de verdad. Si alguna se bloquea, puedes forzar la salida, con aviso.</li>
+    <li>La alerta de memoria indica qué app consume más y llega en 2 minutos cuando la situación es crítica. Haz clic en ella para abrir Liberar memoria.</li>
+    <li>Temperatura de la CPU y la GPU en En vivo y Salud, en los Mac con sensores reconocidos.</li>
+    <li>Widget rectangular con memoria, CPU, GPU y temperatura del SSD.</li>
+    <li>Cubo Tuning ahora busca versiones nuevas de sí mismo una vez al día y te avisa. No se instala nada sin que aceptes, y puedes desactivarlo en Ajustes. Si ya lo habías desactivado, sigue desactivado.</li>
+    <li>La limpieza automática también lleva a la Papelera las cachés de desarrollo sin cambios desde hace 7 días, como npm, Homebrew y Gradle. Puedes desactivarlo en Ajustes.</li>
+    <li>La Limpieza oculta lo que está vacío. Para verlo todo, usa Mostrar elementos vacíos.</li>
+    <li>La pantalla Por app muestra qué ocupa espacio en Claude, Cursor, Grok y Antigravity: cada parte con un nombre sencillo, su tamaño y qué pasa si la borras. Las apps vacías quedan ocultas.</li>
+    <li>Acerca de tiene un enlace a las novedades de la versión que usas, en el blog del sitio.</li>
+  </ul>
+  <h2>Correcciones</h2>
+  <ul>
+    <li>Los permisos de macOS, como el Acceso total al disco, ahora se mantienen después de cada actualización. Si vienes de la 1.0.0, autoriza una última vez: en Ajustes del Sistema › Privacidad y seguridad › Acceso total al disco, quita Cubo Tuning de la lista con − y arrastra la app desde el Finder de vuelta a ella. El aviso dentro de la app muestra cómo hacerlo.</li>
+    <li>Los widgets podían dejar de actualizarse tras una versión nueva de la app. Ahora se recuperan solos y avisan cuando la lectura está desactualizada.</li>
+    <li>Acerca de muestra la propietaria de la app: CuboME.</li>
+    <li>El elemento de pnpm ya no vuelve a la lista después de <code>pnpm store prune</code>. El comando solo aparece cuando hay algo que limpiar, y las carpetas de versiones antiguas de pnpm ya pueden ir a la Papelera.</li>
+    <li>Docker ahora muestra las opciones de limpieza, de la más segura a la más arriesgada, con lo que se va y lo que se queda en cada una. Antes, el comando sugerido también borraba los contenedores parados.</li>
+    <li>Por app ahora cuenta también las carpetas de Claude Code y de Antigravity que quedaban fuera.</li>
+    <li>El Desinstalador ahora quita también las apps del administrador, como Microsoft Outlook: macOS pide tu contraseña. Antes, solo los restos iban a la Papelera y la app se quedaba. Si la app no puede salir, no se mueve nada.</li>
+    <li>Cuando macOS no deja mover carpetas protegidas de una app desinstalada, el Desinstalador dice cuáles quedaron y muestra dónde están.</li>
+    <li>La pantalla Inicio ahora quita los ítems huérfanos: los que intentan abrir un programa que ya no existe. El Desinstalador quita el ítem de inicio junto con la app. También detiene partes de apps ya eliminadas que seguían abiertas y muestra accesos directos rotos.</li>
+    <li>“Abrir al iniciar sesión” sigue activado después de una actualización de Cubo Tuning.</li>
+    <li>Vaciar la Papelera ahora pide el permiso de macOS para usar el Finder. Antes, macOS podía rechazarlo sin preguntar nada.</li>
+    <li>El espacio libre y el total del disco ya no aparecen cortados en la barra lateral.</li>
+  </ul>
+  <p class="req">Requiere macOS 12 o posterior. Funciona en Mac con Apple Silicon e Intel.</p>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cubo Tuning 1.1.0</title>
+<style>
+:root{color-scheme:light dark}
+body{font:13px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;margin:16px 20px;color:#1d1d1f;background:transparent}
+h1{font-size:17px;margin:0 0 2px}
+.data{color:#6e6e73;margin:0 0 14px}
+h2{font-size:13px;margin:14px 0 4px}
+ul{margin:0;padding-left:20px}
+li{margin:2px 0}
+.req{color:#6e6e73;font-size:12px;margin-top:18px;border-top:1px solid #d2d2d7;padding-top:8px}
+@media (prefers-color-scheme:dark){body{color:#f5f5f7}.data,.req{color:#a1a1a6}.req{border-color:#424245}}
+</style>
+</head>
+<body>
+  <h1>Cubo Tuning 1.1.0</h1>
+  <p class="data">Released on December 27, 2026</p>
+  <h2>What’s new</h2>
+  <ul>
+    <li>Free up caches in one click, in the Cleanup tab: browsers, AI agents, developer tools and other apps. Cookies, history, passwords and conversations stay. Open apps are left out, and you can close them and free up everything at once. Caches are deleted for good and apps rebuild them; old logs go to the Trash.</li>
+    <li>Free up caches also removes old versions of Claude Code, Cursor Agent, and Cursor and Antigravity extensions. The current one and any in use stay. In automatic cleanup, they go to the Trash.</li>
+    <li>Free up memory, in the Memory tab and the menu bar: heavy apps sitting idle are already selected, and one click quits them all. Each one quits normally and may ask you to save. At the end you see how much you freed, actually measured. If one is frozen, you can force it to quit, after a warning.</li>
+    <li>The memory alert names the heaviest app and arrives within 2 minutes when things are critical. Click it to open Free up memory.</li>
+    <li>CPU and GPU temperature in Live and Health, on Macs with recognized sensors.</li>
+    <li>Rectangular widget with memory, CPU, GPU and SSD temperature.</li>
+    <li>Cubo Tuning now checks for new versions of itself once a day and lets you know. Nothing is installed unless you accept, and you can turn it off in Settings. If you had turned it off, it stays off.</li>
+    <li>Automatic cleanup also moves development caches untouched for 7 days to the Trash, such as npm, Homebrew and Gradle. You can turn it off in Settings.</li>
+    <li>Cleanup hides what’s empty. To see everything, use Show empty items.</li>
+    <li>By app shows what takes up space in Claude, Cursor, Grok and Antigravity: each part with a plain name, its size and what happens if you delete it. Empty apps are hidden.</li>
+    <li>About links to what’s new in the version you’re using, on the website’s blog.</li>
+  </ul>
+  <h2>Fixes</h2>
+  <ul>
+    <li>macOS permissions, such as Full Disk Access, now stay in place after each update. Coming from 1.0.0, allow it one last time: in System Settings › Privacy & Security › Full Disk Access, remove Cubo Tuning from the list with −, then drag the app back into it from Finder. The notice inside the app shows how.</li>
+    <li>Widgets could stop updating after a new version of the app. They now recover on their own and tell you when a reading is out of date.</li>
+    <li>About now shows the app’s owner: CuboME.</li>
+    <li>The pnpm item no longer comes back after <code>pnpm store prune</code>. The command only shows up when it has something to clean, and folders left by older pnpm versions can now go to the Trash.</li>
+    <li>Docker now shows its cleanup options, from safest to riskiest, with what goes and what stays in each one. Before, the suggested command also deleted stopped containers.</li>
+    <li>By app now also counts the Claude Code and Antigravity folders it used to miss.</li>
+    <li>Uninstaller now also removes apps that belong to the administrator, such as Microsoft Outlook: macOS asks for your password. Before, only the leftovers went to the Trash and the app stayed. If the app can’t be removed, nothing is moved.</li>
+    <li>When macOS won’t let protected folders of an uninstalled app be moved, Uninstaller says which ones stayed and shows where they are.</li>
+    <li>Startup can now remove orphan items: the ones that try to open a program that no longer exists. Uninstaller removes the startup item together with the app. It also stops parts of already removed apps that were still running, and shows broken links.</li>
+    <li>“Open at login” stays on after a Cubo Tuning update.</li>
+    <li>Emptying the Trash now asks for macOS permission to use Finder. Before, macOS could refuse without asking anything.</li>
+    <li>Free space and the disk total are no longer cut off in the sidebar.</li>
+  </ul>
+  <p class="req">Requires macOS 12 or later. Runs on Apple Silicon and Intel Macs.</p>
+</body>
+</html>
