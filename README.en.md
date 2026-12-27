@@ -61,9 +61,10 @@ The result must match the one on the release page.
 
 ## Updates
 
-The app checks for new versions itself, using [Sparkle](https://sparkle-project.org).
+The app checks for new versions once a day and lets you know, using [Sparkle](https://sparkle-project.org).
 It only reads this repository's [`appcast.xml`](appcast.xml). Every update is checked against a digital
-signature before it is installed, and you decide whether to install it.
+signature before it is installed, and nothing is installed unless you accept.
+To turn off automatic checks, open Settings or About. In 1.0.0 they were off by default.
 
 ## Report a problem or suggest an improvement
 

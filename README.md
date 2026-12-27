@@ -62,9 +62,10 @@ O número tem que ser igual ao da página da release.
 
 ## Atualizações
 
-O próprio app procura versões novas, usando o [Sparkle](https://sparkle-project.org).
+O próprio app procura versões novas uma vez por dia e avisa você, usando o [Sparkle](https://sparkle-project.org).
 Ele consulta só o arquivo [`appcast.xml`](appcast.xml) deste repositório. Cada atualização é conferida
-com uma assinatura digital antes de ser instalada, e você escolhe se quer instalar.
+com uma assinatura digital antes de ser instalada, e nada é instalado sem você aceitar.
+Para desligar a busca automática, abra Ajustes ou o Sobre. Na 1.0.0 ela vinha desligada.
 
 ## Relatar um problema ou sugerir melhoria
 
